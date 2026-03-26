@@ -1,0 +1,190 @@
+/* Общие стили */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+/* Навигация сверху */
+.main-nav {
+  background: #693d3d;
+  text-align: center;
+  padding: 15px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.main-nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.main-nav a:hover {
+  color: #eb8a3e;
+}
+
+/* Главная секция */
+.hero {
+  background-image: url("1640312484_2-bigfoto-name-p-interer-kofeini-snaruzhi-v-stile-7.jpg"); /* моя картинка */
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding-top: 60px; /* отступ под фиксированное меню */
+}
+
+.hero-text h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+.hero-text p {
+  margin: 10px 0;
+  font-size: 1.2em;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  background: #693d3d;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #ba5536;
+}
+
+/* Футер */
+footer {
+  background: #46211a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Модальные окна */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.modal:target {
+  display: block;
+  opacity: 1;
+}
+
+.modal-content {
+  background: #fff;
+  margin: 8% auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  transform: translateY(-50px);
+  transition: transform 0.4s ease;
+}
+
+.modal:target .modal-content {
+  transform: translateY(0);
+}
+
+
+#galleryModal .modal-content {
+  width: 95%;
+  max-width: 1200px;
+  margin: 5% auto;
+  text-align: center;
+}
+
+#galleryModal .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-auto-rows: auto;     /* высота строк зависит от фото */
+  gap: 10px;
+  justify-items: center;    /* центрируем фото в ячейках */
+  align-items: start;       /* вертикальные фото тянутся вверх */
+}
+
+#galleryModal .gallery img {
+  width: 100%;
+  height: auto;             /* сохраняем пропорции */
+  border-radius: 8px;
+}
+
+
+.close {
+  float: right;
+  font-size: 24px;
+  text-decoration: none;
+  color: black;
+}
+
+/* Галерея */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 8px;
+}
+
+/* Форма */
+form p {
+  margin: 10px 0;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="time"],
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input[type="submit"] {
+  background-color: #46211a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+input[type="submit"]:hover {
+  background-color: #ba5536;
+}
+
+/* 🔹 Адаптивность */
+@media (max-width: 768px) {
+  .hero-text h1 { font-size: 2em; }
+  .hero-text p { font-size: 1em; }
+  .btn { padding: 10px 15px; }
+  .modal-content { width: 95%; }
+}

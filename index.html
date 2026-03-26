@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Urban Beans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Навигация сверху -->
+  <nav class="main-nav">
+    <a href="#">Головна</a>
+    <a href="#menuModal">Меню</a>
+    <a href="#galleryModal">Галерея</a>
+    <a href="#bookingModal">Бронювання</a>
+  </nav>
+
+  <!-- Главная секция -->
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Urban Beans</h1>
+      <p>Відчуй смак справжньої кави</p>
+      <p>Створено з найкращих інгредієнтів світу</p>
+      <div class="hero-buttons">
+        <a href="#bookingModal" class="btn">Забронювати столик</a>
+      </div>
+    </div>
+  </header>
+
+  <footer>
+    <p>&copy; 2026 Urban Beans</p>
+  </footer>
+
+  <!-- Модальне вікно Меню -->
+  <div id="menuModal" class="modal">
+    <div class="modal-content">
+      <a href="#" class="close">×</a>
+      <h2>Наше Меню</h2>
+      <h3>☕ Кава</h3>
+      <ul>
+        <li>Еспресо — ₴45</li>
+        <li>Американо — ₴56</li>
+        <li>Капучино — ₴35</li>
+      </ul>
+      <h3>🍰 Десерти</h3>
+      <ul>
+        <li>Макарони — ₴115</li>
+        <li>Тірамісу — ₴100</li>
+        <li>Чізкейк — ₴120</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Модальне вікно Галерея -->
+  <div id="galleryModal" class="modal">
+    <div class="modal-content">
+      <a href="#" class="close">×</a>
+      <h2>Атмосфера</h2>
+      <div class="gallery">
+        <img src="kkwhogzqa7sziqvter33x16qpqksjkne.jpg" alt="Інтер’єр кав’ярні">
+        <img src="b51d7a05311974c7ace0ad07e383e8a7.jpg" alt="Еспресо">
+        <img src="5063641e77b0b1741176c13fe3005331.jpg" alt="Американо">
+        <img src="2f53139ff4cb36a33ff4a9582b5be6a9.jpg" alt="Капучино">
+        <img src="33a1a3f0e868a884cd995d22ef9c818a.jpg" alt="Тірамісу">
+        <img src="dessert.jpg.jpg" alt="Чізкейк">
+        <img src="ec1ee7775094851b531765f0084cb0f3.jpg" alt="Макарони">
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальне вікно Бронювання -->
+  <div id="bookingModal" class="modal">
+    <div class="modal-content">
+      <a href="#" class="close">×</a>
+      <h2>Забронювати столик</h2>
+      <form>
+        <p>Ім’я:<br><input type="text" name="name"></p>
+        <p>Номер телефону:<br><input type="text" name="phone"></p>
+        <p>Дата:<br><input type="date" name="date"></p>
+        <p>Час:<br><input type="time" name="time"></p>
+        <p>Кількість людей:<br><input type="number" name="people"></p>
+        <p><label><input type="checkbox" name="terms"> Погоджуюсь з умовами</label></p>
+        <p><label><input type="checkbox" name="promo"> Хочу отримувати акційні пропозиції</label></p>
+        <p><input type="submit" value="Забронювати"></p>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
